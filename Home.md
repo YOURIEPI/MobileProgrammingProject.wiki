@@ -1,7 +1,7 @@
 - use tool <br/>
-Unity 2017.1.1
-blender 2.79
-visual studio community 2015
+Unity 2017.1.1<br/>
+blender 2.79<br/>
+visual studio community 2015<br/>
 
 - Trello <br/>
 https://trello.com/b/fes3rgCI/game-logic-programming-work-flow
